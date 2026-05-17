@@ -1,0 +1,7 @@
+fasttext
+transformers
+torch
+sentencepiece
+sacremoses
+pandas
+langdetect
