@@ -155,6 +155,7 @@ def main():
     # 8. Pisahkan baris high-confidence → id / en / other
     # ─────────────────────────────────────────
     df_id    = df_high[df_high["lang"] == "id"].copy()
+    df_id["text_id"] = df_id["text_merge"]   # ← tambahan: salin teks ke kolom text_id
     df_en    = df_high[df_high["lang"] == "en"].copy()
     df_other = df_high[~df_high["lang"].isin(["id", "en"])].copy()
 

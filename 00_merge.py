@@ -17,7 +17,7 @@ def main():
     
     if "Judul_Buku" in df.columns and "Ringkasan" in df.columns:
         print("🔍 Menggabungkan kolom 'Judul_Buku' dan 'Ringkasan' menjadi field 'text_merge' ...")
-        # Gabungkan dan atasi jika ada nilai kosong (NaN)
+        # Gabungkan Judul_Buku + Ringkasan
         df["text_merge"] = df["Judul_Buku"].fillna("") + ". " + df["Ringkasan"].fillna("")
         
         # Simpan hasilnya ke file dataset_merge.csv
